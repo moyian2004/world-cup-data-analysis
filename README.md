@@ -61,7 +61,7 @@
 ## 📁 项目结构
 
 ```
-├── 2318140629-2-final-project.ipynb   # 主分析 Notebook
+├── final-project.ipynb   # 主分析 Notebook
 ├── dataset-prj/
 │   ├── WorldCupMatches.csv             # 原始比赛数据
 │   ├── WorldCupPlayers.csv             # 原始球员数据
